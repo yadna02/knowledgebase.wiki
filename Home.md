@@ -12,4 +12,8 @@ https://newsapi.org/docs/endpoints/top-headlines
 Https based soap web service with use = encoded
 https://graphical.weather.gov/xml/SOAP_server/ndfdXMLserver.php?wsdl
 
+self-signed-certified with SSL
+http://ics.upjs.sk/~novotnyr/blog/1770/metro-wsimport-maven-and-wsdl-on-self-signed-certified-server
 
+
+ 	 
