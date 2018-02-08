@@ -9,4 +9,7 @@ https://projects.tmforum.org/wiki/display/API/TMF633+Service+Catalog+Management+
 NEWS REST API
 https://newsapi.org/docs/endpoints/top-headlines
 
+Https based soap web service with use = encoded
+https://graphical.weather.gov/xml/SOAP_server/ndfdXMLserver.php?wsdl
+
 
