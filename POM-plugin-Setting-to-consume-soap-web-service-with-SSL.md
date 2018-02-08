@@ -57,3 +57,5 @@
     </plugins>
   </build>
 </project>
+
+http://zoltanaltfatter.com/2016/04/30/soap-over-https-with-client-certificate-authentication/
