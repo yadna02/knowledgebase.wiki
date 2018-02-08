@@ -1,0 +1,7 @@
+Welcome to the knowledgebase wiki!
+
+What is hateoas?
+http://restcookbook.com/Basics/hateoas/
+
+REST API SPECIFICATION
+https://projects.tmforum.org/wiki/display/API/TMF633+Service+Catalog+Management+API+REST+Specification+R16.5.1
